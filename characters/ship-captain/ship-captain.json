@@ -1,0 +1,78 @@
+{
+    "name": "Ship Captain",
+    "sprite": "characters/ship-captain",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 100
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "BuyInteraction",
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "I've just brought my vessel into port. I've a voyage ahead of me and little time to waste."
+                },
+                {
+                    "kind": "line",
+                    "text": "I'll need enough provisions to last my crew until the next port, with contingencies."
+                },
+                {
+                    "kind": "line",
+                    "text": "My crew requires food that won't spoil at sea: sauerkraut, hardtack, salted pork, and the like. Do you have any?"
+                }
+            ],
+            "tags": [
+                "non-perishable-food"
+            ],
+            "buy_budget_range": [
+                150,
+                250
+            ]
+        },
+        "farewell": {
+            "lines": [
+                "I'll be back when the next tide brings me ashore."
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}

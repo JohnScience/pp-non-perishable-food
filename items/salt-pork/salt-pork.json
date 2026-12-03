@@ -11,5 +11,5 @@
     "asset_orientation": "North",
     "base_price": 100,
     "sprite": "items/salt-pork/salt-pork",
-    "chance_weight": 5000
+    "chance_weight": 500
 }

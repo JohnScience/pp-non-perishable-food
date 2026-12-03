@@ -1,0 +1,78 @@
+{
+    "name": "Sailor",
+    "sprite": "characters/sailor",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 100
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "BuyInteraction",
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "Ahoy, merchant! Got anything that'll keep on a long voyage?"
+                },
+                {
+                    "kind": "line",
+                    "text": "Been at sea for weeks. Time to fill the pantry."
+                },
+                {
+                    "kind": "line",
+                    "text": "Got any hardtack, salt pork or anything else with a long shelf life?"
+                }
+            ],
+            "tags": [
+                "non-perishable-food"
+            ],
+            "buy_budget_range": [
+                150,
+                250
+            ]
+        },
+        "farewell": {
+            "lines": [
+                "I'll be back when the next tide brings me ashore."
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}
