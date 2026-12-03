@@ -1,6 +1,6 @@
 {
     "name": "Sailor",
-    "sprite": "characters/sailor",
+    "sprite": "characters/sailor/sailor",
     "spawn_condition": {
         "RandomGeneration": {
             "weight": 100

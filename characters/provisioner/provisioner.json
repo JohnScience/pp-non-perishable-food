@@ -1,6 +1,6 @@
 {
     "name": "Provisioner",
-    "sprite": "characters/provisioner",
+    "sprite": "characters/provisioner/provisioner",
     "spawn_condition": {
         "RandomGeneration": {
             "weight": 100

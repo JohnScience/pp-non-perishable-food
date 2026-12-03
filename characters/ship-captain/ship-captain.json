@@ -1,6 +1,6 @@
 {
     "name": "Ship Captain",
-    "sprite": "characters/ship-captain",
+    "sprite": "characters/ship-captain/ship-captain",
     "spawn_condition": {
         "RandomGeneration": {
             "weight": 100
