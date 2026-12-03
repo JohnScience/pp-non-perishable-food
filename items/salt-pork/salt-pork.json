@@ -1,0 +1,15 @@
+{
+    "name": "salt-pork",
+    "tags": [
+        "non-perishable-food"
+    ],
+    "shape": {
+        "width": 2,
+        "height": 3
+    },
+    "default_orientation": "North",
+    "asset_orientation": "North",
+    "base_price": 100,
+    "sprite": "items/salt-pork/salt-pork",
+    "chance_weight": 5000
+}

@@ -1,0 +1,75 @@
+{
+    "name": "Provisioner",
+    "sprite": "characters/provisioner",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 100
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "SaleInteraction",
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "I've got some goods with impressive shelf life!"
+                },
+                {
+                    "kind": "line",
+                    "text": "The flavor might not be their forte but they sure last a long time!"
+                },
+                {
+                    "kind": "line",
+                    "text": "Here, take a look!"
+                }
+            ],
+            "tags": [
+                "produce"
+            ],
+            "stock_budget": 300
+        },
+        "farewell": {
+            "lines": [
+                "Until next time, friend!"
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}
